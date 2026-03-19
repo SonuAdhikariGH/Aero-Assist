@@ -1,0 +1,200 @@
+[
+  {
+    "topic": "Baggage: Domestic Economy",
+    "keywords": [
+      "check-in",
+      "cabin",
+      "15kg",
+      "7kg",
+      "dimensions",
+      "personal item"
+    ],
+    "content": "Domestic check-in baggage is limited to 15 kg (1 piece). Cabin baggage is 7 kg (1 piece, 55cm x 35cm x 25cm) plus one personal item like a laptop bag or purse up to 3 kg."
+  },
+  {
+    "topic": "Baggage: IndiGoStretch Business",
+    "keywords": ["business class", "stretch", "30kg", "40kg", "12kg cabin"],
+    "content": "IndiGoStretch (Stretch) offers 30 kg check-in (2 pieces) and 12 kg cabin baggage. Stretch+ offers 40 kg check-in (2 pieces) and 12 kg cabin baggage."
+  },
+  {
+    "topic": "Baggage: Excess & Piece Fees",
+    "keywords": [
+      "extra weight",
+      "per kg fee",
+      "additional piece",
+      "airport charges"
+    ],
+    "content": "Domestic excess weight is charged at ₹700 per kg at the airport. Additional pieces incur a flat fee of ₹1000 at the airport or ₹800 if pre-booked online (maximum 2 extra pieces)."
+  },
+  {
+    "topic": "Baggage: Special & Oversized Items",
+    "keywords": ["LCD TV", "golf kit", "surfboard", "bicycle", "handling fee"],
+    "content": "A handling fee of ₹2500 (Domestic) or ₹3500 (International) applies to oversized items such as LCD TVs (>39 inches), golf sets, bicycles, and surfboards."
+  },
+  {
+    "topic": "Cancellations: Domestic Fees (Standard)",
+    "keywords": ["cancel flight", "refund", "72 hours", "cancellation fee"],
+    "content": "Cancellations made 0-72 hours before departure cost ₹3999 (or base fare + fuel surcharge). Cancellations made 72 hours and beyond cost ₹3499. No-show results in forfeiture of fare except taxes."
+  },
+  {
+    "topic": "Cancellations: 24-Hour Free Window",
+    "keywords": ["free cancellation", "full refund", "grace period", "7 days"],
+    "content": "Passengers can cancel or change domestic bookings free of charge within 24 hours of booking, provided the flight is scheduled at least 7 days from the booking date."
+  },
+  {
+    "topic": "Cancellations: Middle East Crisis Waiver (March 2026)",
+    "keywords": [
+      "Dubai",
+      "war waiver",
+      "regional developments",
+      "Istanbul",
+      "March 31"
+    ],
+    "content": "Due to regional volatility, bookings to/from the Middle East and Istanbul made on or before Feb 28, 2026, for travel until March 31, 2026, are eligible for a full refund or free rescheduling."
+  },
+  {
+    "topic": "Payments: Fuel Surcharges (Effective March 14, 2026)",
+    "keywords": ["ATF", "fuel fee", "sector charge", "surcharge", "Iran war"],
+    "content": "Mandatory fuel surcharges per sector: Domestic/Subcontinent (₹425), Middle East (₹900), SE Asia/China/Africa (₹1800), and Europe (₹2300) due to rising ATF prices."
+  },
+  {
+    "topic": "Payments: Convenience & Booking Fees",
+    "keywords": [
+      "booking fee",
+      "non-refundable",
+      "processing",
+      "call center fee"
+    ],
+    "content": "Web/Mobile convenience fee is ₹300 (Domestic) / ₹600 (International). Bookings via Call Center or Airport Counters incur an additional non-refundable fee of ₹500."
+  },
+  {
+    "topic": "Special Assistance: Infants",
+    "keywords": ["baby", "lap child", "7 days", "2 years", "infant fee"],
+    "content": "Infants (7 days to 2 years) pay a fixed fee (approx. ₹3800 for Stretch/Premium, lower for Economy). Allowance includes 7 kg hand baggage; no checked baggage."
+  },
+  {
+    "topic": "Special Assistance: Unaccompanied Minors",
+    "keywords": ["UMNR", "5 to 12 years", "Flying Solo", "guardian"],
+    "content": "Children aged 5-12 years must use 'Flying Solo' service. Fee: ₹4999 (Domestic), ₹9999 (International). Check-in required 2 hours prior with valid guardian ID."
+  },
+  {
+    "topic": "Special Assistance: Pregnancy",
+    "keywords": ["expectant mothers", "fit to fly", "32 weeks", "36 weeks"],
+    "content": "Permitted up to 36 weeks (uncomplicated) or 32 weeks (multiples). 'Fit to Fly' certificate issued within 7 days is mandatory after 28 weeks of pregnancy."
+  },
+  {
+    "topic": "Special Assistance: Disability & Wheelchairs",
+    "keywords": ["wheelchair", "48 hours", "medical help", "safety assistant"],
+    "content": "Wheelchairs must be requested 48 hours in advance. Crew cannot assist with medication, feeding, or restroom personal care; a 'Safety Assistant' is required for these needs."
+  },
+  {
+    "topic": "Special Assistance: Medical Oxygen",
+    "keywords": ["6E-OXY", "cylinder", "breathing", "medical fee"],
+    "content": "IndiGo provides 6E-OXY cylinders for a fee of ₹10000. Requests must be made 48 hours prior. Personal Portable Oxygen Concentrators (POC) must be FAA approved."
+  },
+  {
+    "topic": "Passenger Rights: Plan B (Airline Disruptions)",
+    "keywords": [
+      "reschedule",
+      "airline cancel",
+      "time change",
+      "free rebooking"
+    ],
+    "content": "If IndiGo cancels or reschedules a flight (>1 hr departure or >2 hr arrival), passengers can opt for a full refund or a free alternate flight via the 'Plan B' portal."
+  },
+  {
+    "topic": "Passenger Rights: Delays & Compensation",
+    "keywords": ["meals", "hotel", "DGCA", "6 hours", "overnight"],
+    "content": "Delays >2 hours entitle passengers to meals. Delays >6 hours or overnight disruptions require the airline to provide a full refund or alternate flight plus hotel stay."
+  },
+  {
+    "topic": "Boarding: Gate Closure & Deadlines",
+    "keywords": ["offloaded", "gate close", "25 minutes", "45 minutes"],
+    "content": "Check-in counters close 45 mins (Domestic) / 75 mins (International) before departure. Boarding gates close strictly 25 minutes prior to take-off."
+  },
+  {
+    "topic": "Liability: Lost or Damaged Baggage",
+    "keywords": ["compensation", "mishandled", "SDR", "20000 cap"],
+    "content": "Liability for lost baggage is limited to ₹350 per kg (max ₹20000). For international flights, liability is capped at 1000 Special Drawing Rights (SDR) per passenger."
+  },
+  {
+    "topic": "Add-ons: Fast Forward & Priority",
+    "keywords": ["priority boarding", "FFWD", "skip queue", "check-in"],
+    "content": "Fast Forward service (Priority Check-in/Boarding) costs ₹650 (Domestic) / ₹850 (International). Pre-booking online offers up to 70% discount on these rates."
+  },
+  {
+    "topic": "Add-ons: Seat & Eat",
+    "keywords": ["6E Eats", "XL seats", "snack combo", "pre-book"],
+    "content": "6E Seat & Eat allows pre-selection of a seat and meal at a 50% discount. Pre-booking must be done 24 hours prior to departure for full meal selection."
+  },
+  {
+    "topic": "Refunds: Credit Shell & Timeline",
+    "keywords": ["credit shell", "1 year", "same passenger", "refund mode"],
+    "content": "Refunds are processed to the original payment mode within 7-10 days. Credit Shells are valid for 1 year and can only be used by the original passenger."
+  },
+  {
+    "topic": "Codeshare: Turkish Airlines",
+    "keywords": ["TK", "Istanbul", "USA", "Europe"],
+    "content": "IndiGo's primary long-haul partner. Provides connectivity to 30+ European and 4 US destinations (NYC, Chicago, Washington, Boston) via Istanbul."
+  },
+  {
+    "topic": "Codeshare: Qatar Airways",
+    "keywords": ["QR", "Doha", "Middle East"],
+    "content": "Strategic partnership allowing Qatar Airways to place its code on IndiGo flights across 20+ Indian cities via the Doha hub."
+  },
+  {
+    "topic": "Codeshare: American Airlines",
+    "keywords": ["AA", "USA", "Domestic Feed"],
+    "content": "IndiGo acts as a domestic feeder, placing AA code on 29 routes connecting Delhi and Bengaluru to the United States."
+  },
+  {
+    "topic": "Codeshare: Air France",
+    "keywords": ["AF", "Paris", "Europe"],
+    "content": "Connects IndiGo passengers to 30+ European cities via Paris CDG. Reciprocal agreement for through-check-in and baggage."
+  },
+  {
+    "topic": "Codeshare: KLM",
+    "keywords": ["KL", "Amsterdam", "UK"],
+    "content": "Provides access to 30+ destinations across Europe and the UK via Amsterdam. Supports IndiGo's direct Mumbai-AMS operations."
+  },
+  {
+    "topic": "Codeshare: Virgin Atlantic",
+    "keywords": ["VS", "London", "Manchester"],
+    "content": "Allows seamless booking and loyalty point earning on flights to London Heathrow and Manchester via Delhi and Mumbai."
+  },
+  {
+    "topic": "Codeshare: Qantas",
+    "keywords": ["QF", "Australia", "Singapore"],
+    "content": "Connects Indian travelers to major Australian cities like Sydney and Melbourne via Singapore and Bengaluru."
+  },
+  {
+    "topic": "Codeshare: Jetstar",
+    "keywords": ["JQ", "Australia", "South East Asia"],
+    "content": "Facilitates low-cost connectivity to Australia and New Zealand via Singapore, Bangkok, and Phuket hubs."
+  },
+  {
+    "topic": "Codeshare: Japan Airlines",
+    "keywords": ["JAL", "JL", "Tokyo", "Japan"],
+    "content": "Expanded in Feb 2026. Covers JAL-operated flights between Tokyo (Haneda/Narita) and Delhi/Bengaluru with 6E code."
+  },
+  {
+    "topic": "Codeshare: Malaysia Airlines",
+    "keywords": ["MH", "Kuala Lumpur", "ASEAN"],
+    "content": "Connects 10+ Indian cities to Malaysia's domestic network and Southeast Asia via Kuala Lumpur."
+  },
+  {
+    "topic": "Codeshare: British Airways",
+    "keywords": ["BA", "London Heathrow", "UK"],
+    "content": "Extensive partnership allowing BA passengers to access IndiGo’s domestic network and 6E passengers to reach the UK."
+  },
+  {
+    "topic": "Codeshare: AEGEAN Airlines",
+    "keywords": ["A3", "Athens", "Greece"],
+    "content": "New for 2026. Supports IndiGo’s direct A321XLR flights to Athens, offering onward connections to Greek islands and Europe."
+  },
+  {
+    "topic": "Codeshare: China Southern",
+    "keywords": ["CZ", "Guangzhou", "China"],
+    "content": "Signed Jan 2026. Enhances connectivity between India and China, focusing on the Kolkata-Guangzhou and Delhi-Shanghai sectors."
+  }
+]

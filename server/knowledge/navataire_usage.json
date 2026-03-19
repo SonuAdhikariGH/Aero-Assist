@@ -1,0 +1,117 @@
+[
+  {
+    "topic": "Regular Booking",
+    "keywords": [
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F8",
+      "9 Pax",
+      "PNR",
+      "SSR",
+      "Payment"
+    ],
+    "content": "F3 (Select flight/date) > Enter > F3 (Spacebar select) > Enter > F4 (Reserved) > Enter > F5 (Pax Names/Contact) > Manage SSR/Travel Docs > Enter > Seat Map (Select/Skip) > F6 (Payment) > Save > F7 (Fare Rules) > Enter > F8 (End Record) > Enter."
+  },
+  {
+    "topic": "Credit Shell (CS) Creation",
+    "keywords": [
+      "F10",
+      "F4",
+      "F7",
+      "F8",
+      "F6",
+      "Cancellation",
+      "Credit Shell",
+      "Blue Amount"
+    ],
+    "content": "F10 (Retrieve PNR) > Enter > F4 (Select/Delete) > Enter > F7 (Add Comment) > Save > F8 (End Record) > Enter > Select YES for CS > Enter > F6 (A/C Type: Reservation Credit) > Save > F8 (End Record) > Enter."
+  },
+  {
+    "topic": "Utilizing Credit Shell",
+    "keywords": ["F10", "F6", "Tab", "F8", "Credit File", "CF", "PNR Account"],
+    "content": "F10 (Create fresh booking F3-F5) > Enter > F6 (Payment Mode: CF - Credit File) > A/C Type: Reservation Credit > A/C No: CS PNR > Click Tab (Display balance) > Save > F8 (End Record) > Enter."
+  },
+  {
+    "topic": "Cancellation (Card)",
+    "keywords": [
+      "F10",
+      "F4",
+      "F7",
+      "F8",
+      "Shift+F8",
+      "CCREF",
+      "Refund",
+      "Same Card"
+    ],
+    "content": "F10 (Retrieve PNR) > Enter > F4 (Select/Delete) > Enter > F7 (Comment) > Save > F8 (End Record) > Enter > Select NO for CS > Enter > Shift + F8 (CCREF - Refund) > Send."
+  },
+  {
+    "topic": "Cancellation (Cash/NEFT)",
+    "keywords": [
+      "F10",
+      "F4",
+      "F7",
+      "F8",
+      "Shift+F8",
+      "ACNEFT",
+      "Bank Details",
+      "Reversal"
+    ],
+    "content": "F10 (Retrieve PNR) > Enter > F4 (Select/Delete) > Enter > F7 (Add Bank/NEFT details) > Save > F8 (End Record) > Enter > Select NO for CS > Enter > Shift + F8 (Click ACNEFT) > Send."
+  },
+  {
+    "topic": "Rebooking (Rescheduling)",
+    "keywords": [
+      "F10",
+      "F4",
+      "F3",
+      "F6",
+      "F8",
+      "Change Flight",
+      "3 hours",
+      "Red Amount"
+    ],
+    "content": "F10 (Retrieve PNR) > Enter > F4 (Delete-Yes/Add) > Enter > F3 (Select New Sector/Date) > Enter > F3 (Spacebar select) > Enter > F6 (Collect if Red/Refund if Blue) > Save > F7 (Comment) > Save > F8 (End Record) > Enter."
+  },
+  {
+    "topic": "Divide Out PNR",
+    "keywords": [
+      "F10",
+      "F5",
+      "Divide",
+      "Parent PNR",
+      "Child PNR",
+      "Split Booking"
+    ],
+    "content": "F10 (Retrieve PNR) > Enter > F5 (Select Pax) > Click Divide > Add more Pax if required > Click Divide > New PNR generated (Parent/Child). Note: Not for Groups/Return Fares."
+  },
+  {
+    "topic": "Add SSR",
+    "keywords": [
+      "F10",
+      "F5",
+      "F6",
+      "F8",
+      "Special Service Request",
+      "Manage SSR"
+    ],
+    "content": "F10 (Retrieve PNR) > Enter > F5 (Manage SSR) > Select SSR > Click ADD > Close > F6 (Collect payment if Amt in Red) > Save > F8 (End Record) > Enter."
+  },
+  {
+    "topic": "Add Comments",
+    "keywords": ["F10", "F7", "F8", "Manifest", "Reservation", "Notes"],
+    "content": "F10 (Retrieve PNR) > Enter > F7 (Comments) > Select Manifest or Reservation > Click ADD > Type Comment > Click Save > F8 (End Record) > Enter."
+  },
+  {
+    "topic": "Add Flight",
+    "keywords": ["F10", "F4", "F3", "F6", "F8", "Round Trips", "Active PNR"],
+    "content": "F10 (Retrieve PNR) > Enter > F4 (Reserved Flights > ADD) > Enter > F3 (Select Sector/Date) > Enter > F3 (Spacebar select) > Enter > F4 (Reserved Flights) > Enter > F6 (Payment) > Save > F8 (End Record) > Enter."
+  },
+  {
+    "topic": "Queue PNR",
+    "keywords": ["Shift + F8", "Queue", "Queue PNR"],
+    "content": "Shift + F8 allows you to put PNR under a queue where you can add comments and send it simply"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "topic": "Email: General Customer Support",
+    "keywords": ["customer care", "experience", "complaints", "feedback"],
+    "content": "Primary support: customer.experience@goindigo.in. Alternative for general relations: customer.relations@goindigo.in. Used for booking issues and general inquiries."
+  },
+  {
+    "topic": "Email: Escalations (Nodal/Appellate)",
+    "keywords": [
+      "nodal officer",
+      "appellate authority",
+      "statutory",
+      "escalation"
+    ],
+    "content": "Nodal Officer: nodalofficer@goindigo.in. Appellate Authority: appellateauthority@goindigo.in. Use these only if standard support does not resolve the issue."
+  },
+  {
+    "topic": "Email: Loyalty (BluChip)",
+    "keywords": ["BluChip", "loyalty program", "rewards", "member experience"],
+    "content": "Dedicated support for loyalty members: customer.experience@goindigo.in (subject line 'BluChip'). Handled by the Member Experience Team."
+  },
+  {
+    "topic": "Email: International Reservations",
+    "keywords": ["GSA", "UK", "UAE", "Qatar", "international"],
+    "content": "UAE: uaeres@goindigo.in. UK: ukres@goindigo.in. Qatar: qatarres@goindigo.in. International offices typically follow the format [country/city]res@goindigo.in."
+  },
+  {
+    "topic": "Format: Corporate/Employee",
+    "keywords": ["staff email", "internal format", "official domain"],
+    "content": "Standard employee format: firstname.lastname@goindigo.in. Common variations include firstname@goindigo.in for leadership or firstinitial.lastname@goindigo.in."
+  },
+  {
+    "topic": "Email Structure: Standard Response",
+    "keywords": ["greeting", "PNR reference", "body", "closing"],
+    "content": "Salutation: 'Dear [Name],' or 'Greetings from IndiGo!'. Reference: Always starts with 'With reference to PNR: [ABCDEF]'. Body: Direct and professional, using '6E' branding (e.g., 'the 6E way'). Closing: 'Kind regards, Team IndiGo'."
+  },
+  {
+    "topic": "Email Structure: Confirmations",
+    "keywords": ["itinerary", "flight details", "barcode", "6E"],
+    "content": "Subject: 'Itinerary for [PNR] - [Departure Date]'. Header: Indigo Logo + 'Get set for your 6E journey!'. Layout: Visual blocks for Flight Number, Time, and Terminal. Footer: Mandatory links for Web Check-in and Baggage Guidelines."
+  },
+  {
+    "topic": "Email Tone: Professional/Modern",
+    "keywords": ["polite", "concise", "service-oriented", "6E experience"],
+    "content": "Uses active voice. Frequent use of phrases like 'We are happy to assist,' 'Thank you for choosing IndiGo,' and 'Ensuring a hassle-free experience.' Avoids heavy jargon, focusing on clarity."
+  },
+  {
+    "topic": "Email Signature: Corporate",
+    "keywords": ["tagline", "social links", "legal", "GoIndigo"],
+    "content": "Standard Signature: 'Team IndiGo' followed by the tagline 'IndiGo: India's coolest airline.' Includes social media icons and a legal disclaimer regarding data privacy and terms of carriage."
+  }
+]

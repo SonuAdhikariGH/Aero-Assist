@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <title>Aero Assist</title>
+  </head>
+  <body>
+    <div class="app">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <div class="logo">
+            <span class="logo-icon">✈</span>
+            <span class="logo-text">Aero<strong>Assist</strong></span>
+          </div>
+          <p class="tagline">IndiGo Policy Intelligence</p>
+        </div>
+
+        <nav class="quick-topics">
+          <p class="nav-label">Quick Topics</p>
+          <button
+            class="topic-chip"
+            onclick="quickAsk('What is the domestic baggage allowance?')"
+          >
+            🧳 Baggage Rules
+          </button>
+          <button
+            class="topic-chip"
+            onclick="
+              quickAsk('What are the cancellation fees for domestic flights?')
+            "
+          >
+            ❌ Cancellations
+          </button>
+          <button
+            class="topic-chip"
+            onclick="
+              quickAsk('Can a pregnant passenger fly? What are the rules?')
+            "
+          >
+            🤰 Pregnancy Travel
+          </button>
+          <button
+            class="topic-chip"
+            onclick="
+              quickAsk('What compensation do passengers get for flight delays?')
+            "
+          >
+            ⏱ Flight Delays
+          </button>
+          <button
+            class="topic-chip"
+            onclick="
+              quickAsk('How do I book the Flying Solo service for a child?')
+            "
+          >
+            👦 Unaccompanied Minor
+          </button>
+          <button
+            class="topic-chip"
+            onclick="
+              quickAsk('What are excess baggage charges at the airport?')
+            "
+          >
+            💰 Excess Baggage
+          </button>
+          <button
+            class="topic-chip"
+            onclick="
+              quickAsk(
+                'Write me a sample mail to one of our customer from Indigo',
+              )
+            "
+          >
+            📨 Write Me A Mail
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="clear-btn" onclick="clearChat()">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <polyline points="1 4 1 10 7 10" />
+              <path d="M3.51 15a9 9 0 1 0 .49-3.49" />
+            </svg>
+            New Conversation
+          </button>
+          <p class="version">v1.0 · By Sanu Das Adhikari</p>
+        </div>
+      </aside>
+
+      <!-- Main Chat -->
+      <main class="chat-area">
+        <header class="chat-header">
+          <div class="header-info">
+            <span class="status-dot"></span>
+            <span>Assistant Online</span>
+          </div>
+          <span class="header-policies">100+ policies loaded</span>
+        </header>
+
+        <div class="chat-feed" id="chat-feed">
+          <div class="welcome">
+            <div class="welcome-icon">✈</div>
+            <p>
+              Hi! I'm <strong>Aero Assist</strong>. Ask me anything about IndiGo
+              policies — baggage, cancellations, special assistance, delays, and
+              more.
+            </p>
+          </div>
+        </div>
+
+        <div class="input-area">
+          <div class="input-wrapper">
+            <textarea
+              id="question"
+              placeholder="Ask about any IndiGo policy..."
+              rows="1"
+              oninput="autoResize(this)"
+            ></textarea>
+            <button id="send-btn" onclick="ask()">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </div>
+          <p class="input-hint">
+            Press Enter to send · Shift+Enter for new line
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      function autoResize(el) {
+        el.style.height = "auto";
+        el.style.height = Math.min(el.scrollHeight, 160) + "px";
+      }
+
+      function quickAsk(text) {
+        document.getElementById("question").value = text;
+        ask();
+      }
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
